@@ -115,6 +115,21 @@
   margin: 0;
 }
 
+.company-profile-bio {
+  margin-top: .875rem;
+}
+
+.company-profile-bio summary {
+  color: var(--red);
+  cursor: pointer;
+  font-size: .9375rem;
+  font-weight: 600;
+}
+
+.company-profile-bio p {
+  margin-top: .75rem;
+}
+
 .company-visit {
   background: var(--cream);
   border-top: 1px solid var(--line);

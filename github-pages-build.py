@@ -1,5 +1,6 @@
 from pathlib import Path
 import shutil,re
+from github_pages_routes import publish_routes
 root=Path(__file__).resolve().parent
 source=root/'website'/'public'
 target=root/'docs'
@@ -191,4 +192,5 @@ for p in target.glob('*.html'):
  assert old_origin not in p.read_text()
 page_count = len(list(source.glob('*.html')))
 assert len(list(target.glob('*.html'))) == page_count
-print(f'Prepared {page_count} static pages for GitHub Pages, with email enquiries and the custom domain.')
+clean_routes = publish_routes(target, new_origin)
+print(f'Prepared {page_count} static pages and {clean_routes} clean URLs for GitHub Pages.')

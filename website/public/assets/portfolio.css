@@ -151,7 +151,8 @@
 }
 
 .listing-status[data-status="new"] {
-  background: #1b4a39;
+  background: #55df70;
+  color: #102c19;
 }
 
 .listing-status[data-status="offer"] {

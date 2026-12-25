@@ -131,3 +131,25 @@
   outline: 2px solid var(--red);
   outline-offset: 2px;
 }
+
+.listing-status {
+  position: absolute;
+  z-index: 2;
+  inset-block-start: .8rem;
+  inset-inline-start: .8rem;
+  padding: .33rem .72rem;
+  border-radius: 2px;
+  background: #2b3531;
+  color: #fff;
+  font-size: .75rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.listing-status[data-status="new"] {
+  background: #1b4a39;
+}
+
+.listing-status[data-status="offer"] {
+  background: #982229;
+}

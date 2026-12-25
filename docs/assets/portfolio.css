@@ -105,13 +105,21 @@
   display: none;
 }
 
-.land-card .land-brief-link {
-  width: 100%;
-  min-height: 44px;
+.land-card-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.75rem), 1fr));
+  gap: .5rem;
   margin-top: .75rem;
-  padding: .5rem .75rem;
-  color: var(--red);
+}
+
+.land-card-actions .btn {
+  min-height: 44px;
+  padding: .5rem .625rem;
   text-align: center;
+}
+
+.land-card-actions .land-brief-link {
+  color: var(--red);
 }
 
 .land-card .land-brief-link:hover {
@@ -119,7 +127,7 @@
   background: var(--cream);
 }
 
-.land-card .land-brief-link:focus-visible {
+.land-card-actions .btn:focus-visible {
   outline: 2px solid var(--red);
   outline-offset: 2px;
 }

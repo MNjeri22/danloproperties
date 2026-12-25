@@ -135,15 +135,19 @@
 .listing-status {
   position: absolute;
   z-index: 2;
-  inset-block-start: .8rem;
-  inset-inline-start: .8rem;
-  padding: .33rem .72rem;
-  border-radius: 2px;
+  inset-block-start: 0;
+  inset-inline-start: 1rem;
+  min-inline-size: 3.75rem;
+  padding: .75rem .75rem 1.1rem;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 7px), 0 100%);
   background: #2b3531;
   color: #fff;
-  font-size: .75rem;
+  font-size: .875rem;
   font-weight: 700;
-  line-height: 1.25;
+  line-height: 1.2;
+  letter-spacing: .04em;
+  text-align: center;
+  text-transform: uppercase;
 }
 
 .listing-status[data-status="new"] {

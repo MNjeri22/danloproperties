@@ -14,7 +14,7 @@
       if (!property && visitLink) property = new URL(visitLink.href).searchParams.get('property');
       const query = new URLSearchParams({ inquiry: type || 'contact' });
       if (property) query.set('property', property);
-      location.href = 'index.html?' + query + '#contact';
+      location.href = '/contact/?' + query;
       return;
     }
 
@@ -103,7 +103,7 @@
     const subject = 'Danlo Properties — ' + types[type] + (title ? ' | ' + title : '');
     const lines = ['Hello Danlo Properties,', '', types[type]];
     if (property) {
-      lines.push('Property: ' + title + ' (' + property.area + ')', 'Listing: ' + new URL(property.url, location.href).href);
+      lines.push('Property: ' + title + ' (' + property.area + ')', 'Listing: ' + new URL(property.url, document.baseURI).href);
     }
     if (type === 'visit') {
       lines.push('Preferred date: ' + values.get('visitDate'), 'Preferred time: ' + values.get('visitTime') + ' (Kenya time)', 'Please confirm availability and the meeting point.');

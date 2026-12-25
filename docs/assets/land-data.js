@@ -116,7 +116,7 @@ function pricePerAcre(property) {
 
 function renderLandDetails(property) {
   const list = property.details.map(detail => '<li>' + detail + '</li>').join('');
-  const enquiry = 'index.html?inquiry=property&amp;property=' + encodeURIComponent(property.id) + '#contact';
+  const enquiry = '/contact/?inquiry=property&amp;property=' + encodeURIComponent(property.id);
   return '<div class="detail-location">' + property.area + '</div><h2 id="panel-title">' + property.title
     + '</h2><div class="detail-summary"><div><span>Land size</span><strong>' + landSize(property)
     + '</strong></div><div><span>Asking price</span><strong>' + landPrice(property)

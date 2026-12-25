@@ -1,11 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.danlopropertiesltd.com/</loc>
+    <loc>https://www.danlopropertiesltd.com/home/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://www.danlopropertiesltd.com/land.html</loc>
+    <loc>https://www.danlopropertiesltd.com/about-us/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.danlopropertiesltd.com/properties/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
@@ -61,7 +65,7 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://www.danlopropertiesltd.com/articles.html</loc>
+    <loc>https://www.danlopropertiesltd.com/articles/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
@@ -85,11 +89,20 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://www.danlopropertiesltd.com/international-investors.html</loc>
+    <loc>https://www.danlopropertiesltd.com/international-investors/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://www.danlopropertiesltd.com/institutional-investors.html</loc>
+    <loc>https://www.danlopropertiesltd.com/institutional-investors/</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.danlopropertiesltd.com/services/</loc>
+  </url>
+  <url>
+    <loc>https://www.danlopropertiesltd.com/contact/</loc>
+  </url>
+  <url>
+    <loc>https://www.danlopropertiesltd.com/sold-properties/</loc>
   </url>
 </urlset>

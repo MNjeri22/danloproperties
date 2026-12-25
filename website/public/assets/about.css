@@ -1,0 +1,191 @@
+.company-page h1,
+.company-page h2,
+.company-founder h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -.035em;
+}
+
+.company-page h1 {
+  margin: 0 0 1.125rem;
+  font-size: clamp(2.625rem, 5.1vw, 4.5rem);
+  line-height: 1.06;
+}
+
+.company-page h2,
+.company-founder h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(2.125rem, 3.7vw, 3.25rem);
+  line-height: 1.12;
+}
+
+.company-page p,
+.company-founder p {
+  margin: 0 0 1.125rem;
+  color: var(--gray);
+  max-width: 56ch;
+}
+
+.company-hero {
+  padding-block: clamp(2.75rem, 6.5vw, 6rem);
+}
+
+.company-hero-grid,
+.company-story-grid,
+.company-founder-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.company-hero-copy p {
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+}
+
+.company-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.5rem;
+}
+
+.company-hero-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  height: auto;
+  object-fit: cover;
+}
+
+.company-story {
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+  background: var(--cream);
+  border-block: 1px solid var(--line);
+}
+
+.company-principle {
+  margin: 0;
+  padding: clamp(1.5rem, 4vw, 3.25rem);
+  border-left: 3px solid var(--gold);
+  background: #1d352d;
+  color: #fff;
+  font: 400 clamp(1.625rem, 3vw, 2.625rem)/1.25 Georgia, serif;
+}
+
+.company-team {
+  padding-block: clamp(2.75rem, 6.5vw, 5.75rem);
+  scroll-margin-top: 7.5rem;
+}
+
+.company-team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(.875rem, 2vw, 1.5rem);
+  margin-top: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.company-profile {
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: var(--cream);
+}
+
+.company-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 42%;
+  background: #e9e4d9;
+}
+
+.company-profile-copy {
+  padding: clamp(1rem, 2vw, 1.5rem);
+}
+
+.company-profile-copy h3 {
+  margin: 0 0 .625rem;
+  font: 400 clamp(1.25rem, 1.9vw, 1.625rem)/1.18 Georgia, serif;
+}
+
+.company-profile-copy p {
+  font-size: .9375rem;
+  margin: 0;
+}
+
+.company-visit {
+  background: var(--cream);
+  border-top: 1px solid var(--line);
+}
+
+.company-visit-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2.5rem;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: clamp(2rem, 5vw, 3.5rem);
+}
+
+.company-visit h2,
+.company-visit p {
+  margin: 0;
+}
+
+.company-visit p {
+  margin-top: .625rem;
+}
+
+.company-founder {
+  padding-block: clamp(2.75rem, 6vw, 5.25rem);
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 7.5rem;
+}
+
+.company-founder-grid {
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+}
+
+.company-founder .company-portrait {
+  aspect-ratio: 4 / 3;
+}
+
+.company-founder .company-actions {
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 1000px) {
+  .company-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .company-hero-grid,
+  .company-story-grid,
+  .company-founder-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .company-founder-copy {
+    grid-row: 1;
+  }
+
+  .company-team,
+  .company-founder {
+    scroll-margin-top: 6rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .company-team-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .company-actions > a,
+  .company-visit-inner > a {
+    width: 100%;
+  }
+}

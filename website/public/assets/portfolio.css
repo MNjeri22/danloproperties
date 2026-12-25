@@ -1,0 +1,118 @@
+.property-context {
+  margin-block: 2.25rem;
+}
+
+.property-vision {
+  margin-block: 2.25rem;
+}
+
+.concept-grid, .investor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 1rem;
+}
+
+.concept-card {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line, #ded8d1);
+  background: #faf7f2;
+}
+
+.concept-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 619 / 417;
+  object-fit: cover;
+}
+
+.concept-card figcaption {
+  padding: .85rem 1rem;
+  font-size: .875rem;
+}
+
+.concept-card figcaption strong {
+  display: block;
+  color: #2f2523;
+  font-size: 1rem;
+}
+
+.concept-note, .property-context-source {
+  color: #5e5551;
+  font-size: .9rem;
+}
+
+.property-context-source a, .investor-main a:not(.btn) {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.land-concept-label {
+  display: block;
+  color: #5e5551;
+  margin-bottom: .65rem;
+  font-size: .8rem;
+}
+
+.property-visual-caption {
+  margin: .6rem 0 0;
+  color: #5e5551;
+  font-size: .85rem;
+}
+
+.investor-section {
+  padding-block: 2.75rem;
+  background: #f7f2ec;
+  scroll-margin-top: 6rem;
+}
+
+.investor-grid article {
+  min-width: 0;
+  padding: 1.25rem;
+  background: #fff;
+  border: 1px solid var(--line, #ded8d1);
+}
+
+.investor-grid h3 {
+  margin-top: 0;
+}
+
+.investor-main {
+  padding-block: clamp(2rem, 6vw, 4rem);
+}
+
+.investor-main section {
+  max-width: 72ch;
+  margin-block: 2.25rem;
+}
+
+.investor-main .investor-grid {
+  margin-block: 2rem;
+}
+
+.investor-main li + li {
+  margin-top: .5rem;
+}
+
+#navigation .mega-investors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem 1.2rem;
+}
+
+.scope-inner {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+}
+
+.investment-fields {
+  grid-column: 1 / -1;
+  min-width: 0;
+  margin: 0;
+  padding: .9rem;
+  border: 1px solid var(--line, #ded8d1);
+}
+
+.investment-fields[hidden] {
+  display: none;
+}

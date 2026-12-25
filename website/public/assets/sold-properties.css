@@ -5,20 +5,15 @@
   scroll-margin-top: 7rem;
 }
 .sold-section h2 {font: normal clamp(2rem, 4.25vw, 2.75rem)/1.2 Georgia, serif; margin: 0 0 1.5rem;}
-.sold-section h3 {font: normal 1.4rem/1.3 Georgia, serif; margin: 0 0 .75rem;}
-.sold-content {display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;}
 .sold-empty {margin: 0; padding: 1.25rem; background: #fff; border: 1px solid var(--line); color: var(--gray);}
 .sold-next {margin-top: 1rem;}
 .sold-next a {display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--red); font-weight: 600; text-decoration: underline; text-underline-offset: .2em;}
-.sold-property-grid, .sold-reviews {display: grid; gap: 1rem;}
-.sold-property-card, .sold-client-review {border: 1px solid var(--line); background: #fff; overflow: hidden;}
+.sold-property-grid {display: grid; gap: 1rem;}
+.sold-property-card {border: 1px solid var(--line); background: #fff; overflow: hidden;}
 .sold-property-photo {position: relative; aspect-ratio: 16 / 9;}
 .sold-property-photo img {width: 100%; height: 100%; object-fit: cover; display: block;}
 .sold-property-badge {position: absolute; top: .75rem; left: .75rem; background: #fff; color: var(--red); font-size: .875rem; font-weight: 700; padding: .35rem .75rem;}
-.sold-property-copy, .sold-client-review {padding: 1.25rem;}
-.sold-property-copy small, .sold-property-copy p, .sold-client-review figcaption {color: var(--gray);}
+.sold-property-copy {padding: 1.25rem;}
+.sold-property-copy small, .sold-property-copy p {color: var(--gray);}
 .sold-property-copy h4 {font: normal 1.5rem/1.3 Georgia, serif; margin: .5rem 0;}
-.sold-property-copy p, .sold-client-review {margin: 0;}
-.sold-client-review blockquote {font: normal 1.2rem/1.6 Georgia, serif; margin: 0 0 .75rem; overflow-wrap: anywhere;}
-.sold-client-review strong {display: block; color: var(--ink);}
-@media (max-width: 640px) {.sold-content {grid-template-columns: 1fr;}}
+.sold-property-copy p {margin: 0;}

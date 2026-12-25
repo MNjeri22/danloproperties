@@ -13,13 +13,23 @@ const params = new URLSearchParams(location.search);
 const entries = landInventory.map(property => ({
   property,
   card: grid.querySelector('[data-land="' + property.id + '"]'),
-  searchText: [property.title, property.area, property.acres, property.description, ...property.tags, ...property.details].join(' ').toLowerCase()
+  searchText: [property.title, property.area, landSize(property), landPrice(property), property.description, property.surroundings, ...property.tags, ...property.details].join(' ').toLowerCase()
 }));
+function orderBy(value, direction) {
+  return (a, b) => {
+    const left = value(a.property);
+    const right = value(b.property);
+    if (left == null) return right == null ? 0 : 1;
+    if (right == null) return -1;
+    return direction * (left - right);
+  };
+}
+
 const sorting = {
-  'size-up': (a, b) => a.property.acres - b.property.acres,
-  'size-down': (a, b) => b.property.acres - a.property.acres,
-  'price-up': (a, b) => a.property.price - b.property.price,
-  'price-down': (a, b) => b.property.price - a.property.price
+  'size-up': orderBy(property => property.acres, 1),
+  'size-down': orderBy(property => property.acres, -1),
+  'price-up': orderBy(pricePerAcre, 1),
+  'price-down': orderBy(pricePerAcre, -1)
 };
 
 function filterLand() {

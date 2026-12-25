@@ -1,6 +1,6 @@
 (()=>{
- const propertiesHost=document.getElementById('sold-property-grid'),reviewsHost=document.getElementById('sold-reviews');
- if(!propertiesHost||!reviewsHost)return;
+ const propertiesHost=document.getElementById('sold-property-grid');
+ if(!propertiesHost)return;
  const text=(tag,value,className)=>{const el=document.createElement(tag);el.textContent=String(value);if(className)el.className=className;return el;};
  fetch('assets/sold-properties.json').then(response=>{if(!response.ok)throw new Error('Unavailable');return response.json();}).then(data=>{
   const properties=Array.isArray(data.properties)?data.properties.filter(p=>p&&p.id&&p.title&&p.location):[];
@@ -17,10 +17,5 @@
     card.append(copy);propertiesHost.append(card);
    });
   }
-  const reviews=Array.isArray(data.reviews)?data.reviews.filter(r=>r&&r.name&&r.quote&&(!r.propertyId||properties.some(p=>p.id===r.propertyId))):[];
-  if(reviews.length){reviewsHost.replaceChildren();reviews.forEach(r=>{
-   const figure=document.createElement('figure');figure.className='sold-client-review';figure.append(text('blockquote','“'+r.quote+'”'));
-   const caption=document.createElement('figcaption');caption.append(text('strong',r.name));const property=properties.find(p=>p.id===r.propertyId);if(property)caption.append(text('span',property.title));figure.append(caption);reviewsHost.append(figure);
-  });}
  }).catch(()=>{});
 })();

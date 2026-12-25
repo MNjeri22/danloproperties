@@ -3,8 +3,8 @@ const button=document.getElementById('copy-property'),feedback=document.getEleme
 if(!button)return;
 const p=landInventory.find(p=>new URL(p.url,location.href).pathname===location.pathname);if(!p)return;
 const url=document.querySelector('link[rel="canonical"]')?.href||location.origin+location.pathname;
-const title=p.acres+' acres — '+p.title;
-const details=[title,'Location: '+p.area,'Asking price: KSh '+p.price+' million per acre'+(p.negotiable?' (negotiable)':''),p.description,'','Contact Danlo Properties Ltd: +254 726 892 581','Confirm current availability and property details with Danlo.'].join('\n');
+const title=landSize(p)+' — '+p.title;
+const details=[title,'Location: '+p.area,'Asking price: '+landPrice(p)+(p.negotiable?' (negotiable)':''),p.description,'','Contact Danlo Properties Ltd: +254 726 892 581','Confirm current availability and property details with Danlo.'].join('\n');
 const message=details+'\n\n'+url;
 document.getElementById('share-whatsapp').href='https://wa.me/?text='+encodeURIComponent(message);
 document.getElementById('share-email').href='mailto:?subject='+encodeURIComponent('Danlo Properties — '+title)+'&body='+encodeURIComponent(message);

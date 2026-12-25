@@ -38,7 +38,7 @@
   font-size: 1rem;
 }
 
-.concept-note, .property-context-source {
+.property-context-source {
   color: #5e5551;
   font-size: .9rem;
 }
@@ -48,18 +48,6 @@
   text-underline-offset: .2em;
 }
 
-.land-concept-label {
-  display: block;
-  color: #5e5551;
-  margin-bottom: .65rem;
-  font-size: .8rem;
-}
-
-.property-visual-caption {
-  margin: .6rem 0 0;
-  color: #5e5551;
-  font-size: .85rem;
-}
 
 .investor-section {
   padding-block: 2.75rem;
@@ -115,4 +103,23 @@
 
 .investment-fields[hidden] {
   display: none;
+}
+
+.land-card .land-brief-link {
+  width: 100%;
+  min-height: 44px;
+  margin-top: .75rem;
+  padding: .5rem .75rem;
+  color: var(--red);
+  text-align: center;
+}
+
+.land-card .land-brief-link:hover {
+  border-color: var(--red);
+  background: var(--cream);
+}
+
+.land-card .land-brief-link:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
 }

@@ -101,6 +101,11 @@
   background: #e9e4d9;
 }
 
+.company-portrait-founder {
+  object-position: center top;
+  background: #fff;
+}
+
 .company-profile-copy {
   padding: clamp(1rem, 2vw, 1.5rem);
 }

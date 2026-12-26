@@ -155,6 +155,11 @@
   color: #102c19;
 }
 
-.listing-status[data-status="offer"] {
+.listing-status[data-status="sold-out"] {
   background: #982229;
+}
+
+.listing-status[data-status="offer"] {
+  background: #f3bf4f;
+  color: #342208;
 }

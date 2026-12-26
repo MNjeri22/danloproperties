@@ -102,24 +102,27 @@
 .land-slideshow-controls [data-slide-count]{padding:0 .2rem;color:var(--gray);font-size:.8rem}
 @media(max-width:700px){.land-slide{grid-template-columns:1fr}.land-slide-photo,.land-slide-photo img{min-height:0}.land-slide-photo img{height:auto;aspect-ratio:1.95}}
 
-.sale-reviews{padding:clamp(2.5rem,5vw,4.5rem) 0;background:var(--cream);border-top:1px solid var(--line);scroll-margin-top:100px}
-.sale-review-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.15rem}
-.sale-review-heading h2{margin:0;font:normal clamp(1.9rem,4vw,2.85rem)/1.15 Georgia,serif}
-.sale-review-controls{display:flex;gap:.4rem;flex-shrink:0}
+.sale-reviews{--review-green:#1d382f;--review-gold:#e2c483;padding:clamp(2.75rem,6vw,5rem) 0;background:var(--review-green);color:#fffaf1;scroll-margin-top:100px}
+.sale-review-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:clamp(1.1rem,3vw,1.8rem)}
+.sale-review-heading h2{margin:0;font:normal clamp(1.95rem,4.8vw,3.75rem)/1.06 Georgia,serif;letter-spacing:-.025em}
+.sale-review-note{margin:.5rem 0 0;color:#deebe3;font-size:.875rem}
+.sale-review-controls{display:flex;gap:.45rem;flex-shrink:0}
 .sale-review-controls[hidden]{display:none}
-.sale-review-controls button{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:3px;background:#fff;color:var(--red)}
-.sale-review-controls button:hover:not(:disabled){border-color:var(--red)}
-.sale-review-controls button:disabled{opacity:.42;cursor:default}
+.sale-review-controls button{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--review-gold);border-radius:50%;background:transparent;color:#fffaf1}
+.sale-review-controls button:hover:not(:disabled){background:var(--review-gold);color:var(--review-green)}
+.sale-review-controls button:disabled{opacity:.45;cursor:default}
 .sale-review-controls svg{width:18px;height:18px}
-.sale-review-track{--review-gap:1rem;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 2 * var(--review-gap)) / 3);gap:var(--review-gap);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:0 0 .85rem;scrollbar-width:thin;scrollbar-color:#9a857c var(--cream)}
-.sale-review-card{scroll-snap-align:start;padding:1.2rem 1.3rem;border:1px solid var(--line);border-radius:3px;background:#fff}
-.sale-review-location{margin:0 0 .35rem;color:var(--gray);font-size:.8rem;font-weight:600}
-.sale-review-card h3{margin:0;font:normal 1.45rem/1.25 Georgia,serif}
-.sale-review-summary{margin:.75rem 0 0;color:var(--gray);font-size:.93rem;line-height:1.65}
-.sale-review-name{margin:.85rem 0 0;font-size:.88rem;font-weight:700}
-.sale-review-note{margin:-.35rem 0 1rem;color:var(--gray);font-size:.9rem}
+.sale-review-track{--review-gap:1rem;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 2 * var(--review-gap)) / 3);gap:var(--review-gap);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:0 0 .85rem;scrollbar-width:thin;scrollbar-color:var(--review-gold) var(--review-green)}
+.sale-review-track:focus-visible{outline:2px solid var(--review-gold);outline-offset:4px}
+.sale-review-card{display:flex;flex-direction:column;min-width:0;scroll-snap-align:start;padding:clamp(1.1rem,2.3vw,1.65rem);border:1px solid #e3d7bc;border-top:3px solid var(--review-gold);border-radius:8px;background:#fbf8f1;color:var(--review-green)}
+.sale-review-mark{height:2rem;color:#8a6830;font:normal 3.3rem/1 Georgia,serif}
+.sale-review-summary{margin:.4rem 0 1.25rem;font:normal clamp(1.1rem,1.7vw,1.35rem)/1.5 Georgia,serif}
+.sale-review-person{display:flex;align-items:center;gap:.65rem;margin-top:auto;padding-top:.85rem;border-top:1px solid #e5dac6}
+.sale-review-initials{display:grid;place-items:center;flex:0 0 2.5rem;height:2.5rem;border-radius:50%;background:#e3eee5;color:var(--review-green);font-size:.78rem;font-weight:700}
+.sale-review-name{margin:0;color:var(--review-green);font:700 .95rem/1.3 Inter,Arial,sans-serif}
+.sale-review-property{margin:.2rem 0 0;color:#575b55;font-size:.78rem;line-height:1.4}
 @media(max-width:900px){.sale-review-track{grid-auto-columns:calc((100% - var(--review-gap)) / 2)}}
-@media(max-width:580px){.sale-review-track{--review-gap:.7rem;grid-auto-columns:88%}.sale-review-card{padding:1rem}}
+@media(max-width:580px){.sale-review-track{--review-gap:.7rem;grid-auto-columns:88%}}
 </style><meta name="description" content="Danlo Properties presents residential, industrial, institutional, commercial and agricultural land for local and international investors in Kenya."><link rel="canonical" href="https://www.danlopropertiesltd.com/home/"><meta name="theme-color" content="#B82025"><link rel="icon" type="image/png" href="assets/danlo-logo.png"><meta property="og:site_name" content="Danlo Properties Ltd"><meta property="og:locale" content="en_KE"><meta property="og:type" content="website"><meta property="og:title" content="Strategic Land Opportunities in Kenya | Danlo Properties Ltd"><meta property="og:description" content="Danlo Properties presents residential, industrial, institutional, commercial and agricultural land for local and international investors in Kenya."><meta property="og:url" content="https://www.danlopropertiesltd.com/home/"><meta property="og:image" content="https://www.danlopropertiesltd.com/assets/danlo-logo.png"><meta property="og:image:alt" content="Danlo Properties roof and skyline logo"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Land for Sale in Kenya | Danlo Properties Ltd"><meta name="twitter:description" content="Explore land for sale in Kinanie, Lukenya, Kitengela, Karen, and Konza / Malili. View acreage, asking prices, and arrange a site visit with Danlo."><meta name="twitter:image" content="https://www.danlopropertiesltd.com/assets/danlo-logo.png"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.danlopropertiesltd.com/#webpage", "url": "https://www.danlopropertiesltd.com/", "name": "Strategic Land Opportunities in Kenya | Danlo Properties Ltd", "description": "Danlo Properties presents residential, industrial, institutional, commercial and agricultural land for local and international investors in Kenya.", "inLanguage": "en-KE", "isPartOf": {"@id": "https://www.danlopropertiesltd.com/#website"}}, {"@type": "Organization", "@id": "https://www.danlopropertiesltd.com/#organization", "name": "Danlo Properties Ltd", "legalName": "Danlo Properties Ltd", "url": "https://www.danlopropertiesltd.com/", "logo": {"@type": "ImageObject", "url": "https://www.danlopropertiesltd.com/assets/danlo-logo.png"}, "email": "danlopropertiesltd@gmail.com", "telephone": "+254726892581", "slogan": "Promoting Integrity, Trust & Reliability Over Profit", "contactPoint": [{"@type": "ContactPoint", "telephone": "+254726892581", "contactType": "sales", "availableLanguage": ["English"]}, {"@type": "ContactPoint", "telephone": "+254707117466", "contactType": "sales", "availableLanguage": ["English"]}], "location": {"@type": "Place", "name": "Kitengela, Kajiado, Kenya"}}, {"@type": "WebSite", "@id": "https://www.danlopropertiesltd.com/#website", "name": "Danlo Properties Ltd", "url": "https://www.danlopropertiesltd.com/", "inLanguage": "en-KE", "publisher": {"@id": "https://www.danlopropertiesltd.com/#organization"}}]}</script><link rel="stylesheet" href="assets/shortlist.css"><link rel="stylesheet" href="assets/properties-menu.css?v=3"><link rel="stylesheet" href="assets/portfolio.css?v=6"><link rel="stylesheet" href="assets/about.css?v=3"><link rel="stylesheet" href="assets/chat.css?v=2">
 </head><body id="page-top"><a class="skip-link" href="#home">Skip to content</a>
 <button class="announcement" data-panel="visit" aria-label="Book a site visit Now"><span class="announcement-track" aria-hidden="true"><span class="announcement-group"><span>Book a site visit Now <span class="announcement-dot">•</span></span><span>Book a site visit Now <span class="announcement-dot">•</span></span><span>Book a site visit Now <span class="announcement-dot">•</span></span><span>Book a site visit Now <span class="announcement-dot">•</span></span><span>Book a site visit Now <span class="announcement-dot">•</span></span><span>Book a site visit Now <span class="announcement-dot">•</span></span></span><span class="announcement-group"><span>Book a site visit Now <span class="announcement-dot">•</span></span><span>Book a site visit Now <span class="announcement-dot">•</span></span><span>Book a site visit Now <span class="announcement-dot">•</span></span><span>Book a site visit Now <span class="announcement-dot">•</span></span><span>Book a site visit Now <span class="announcement-dot">•</span></span><span>Book a site visit Now <span class="announcement-dot">•</span></span></span></span></button>
@@ -287,40 +290,62 @@
   </div>
 </section>
 <section class="services-section" id="services" aria-labelledby="services-title"><div class="wrap"><div class="services-heading"><div><div class="eyebrow">OUR SERVICES</div><h2 id="services-title">From your first question<br>to a site visit.</h2></div><p>Start with a property, a clear set of requirements, or a conversation about your plans.</p></div><div class="service-list"><article class="service-item"><div class="service-icon"><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 11 13-6 15 7-13 7-15-8Z M4 17l15 8 13-7 M4 23l15 8 13-7"/></svg></div><h3>Land sales</h3><p>Explore land opportunities by location, acreage, asking price, and potential use. Review the details and contact Danlo about a parcel that interests you.</p><a class="service-action" href="#featured-land">Explore featured land<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></a></article><article class="service-item"><div class="service-icon"><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h26M5 19h26M5 29h26"/><circle cx="13" cy="9" r="3" fill="white"/><circle cx="24" cy="19" r="3" fill="white"/><circle cx="16" cy="29" r="3" fill="white"/></svg></div><h3>Your land requirements</h3><p>Tell us your preferred location, acreage, budget, and intended use so we can discuss your requirements and relevant land opportunities.</p><button class="service-action" data-panel="requirements">Share your requirements<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></button></article><article class="service-item"><div class="service-icon"><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M29 15c0 9-11 18-11 18S7 24 7 15a11 11 0 0 1 22 0Z"/><circle cx="18" cy="15" r="4"/></svg></div><h3>Site visit arrangements</h3><p>See the location for yourself. Contact Danlo with the property you are interested in and your preferred date to discuss and arrange a visit.</p><button class="service-action" data-panel="visit">Arrange a site visit<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></button></article></div></div></section>
-<section class="sale-reviews" id="buyer-reviews" aria-labelledby="buyer-reviews-title">
+<section class="sale-reviews" id="buyer-reviews" aria-labelledby="client-reviews-title">
   <div class="wrap">
     <div class="sale-review-heading">
-      <h2 id="buyer-reviews-title">Buyer reviews</h2>
+      <div>
+        <h2 id="client-reviews-title">What our clients say</h2>
+        <p class="sale-review-note">Adapted from client feedback</p>
+      </div>
       <div class="sale-review-controls" hidden>
         <button type="button" data-review-prev aria-label="Previous review" aria-controls="sale-review-track"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M16 10H4m5-5-5 5 5 5"/></svg></button>
         <button type="button" data-review-next aria-label="Next review" aria-controls="sale-review-track"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></button>
       </div>
     </div>
-    <p class="sale-review-note">Summaries of buyer feedback.</p>
-    <div class="sale-review-track" id="sale-review-track" tabindex="0" role="group" aria-label="Reviews for sold properties">
+    <div class="sale-review-track" id="sale-review-track" tabindex="0" role="group" aria-label="Client reviews for sold properties">
       <article class="sale-review-card">
-        <p class="sale-review-location">Mua Hills, Machakos</p>
-        <h3>Kyasila · 4 acres</h3>
-        <p class="sale-review-summary">The purchase moved quickly and smoothly. The buyer appreciated the clear guidance from the first consultation through to completion.</p>
-        <p class="sale-review-name">Lucy Kimani</p>
+        <span class="sale-review-mark" aria-hidden="true">“</span>
+        <p class="sale-review-summary">My purchase was quick and smooth. I appreciated the clear guidance from my first consultation right through to the final step.</p>
+        <div class="sale-review-person">
+          <span class="sale-review-initials" aria-hidden="true">LK</span>
+          <div>
+            <h3 class="sale-review-name">Lucy Kimani</h3>
+            <p class="sale-review-property">Kyasila, Mua Hills · 4 acres</p>
+          </div>
+        </div>
       </article>
       <article class="sale-review-card">
-        <p class="sale-review-location">Machakos</p>
-        <h3>Kitanga · 1.75 acres</h3>
-        <p class="sale-review-summary">The buyer valued the team’s cooperation and support throughout the purchase. The process was efficient and met their expectations.</p>
-        <p class="sale-review-name">Richard Kivuvi</p>
+        <span class="sale-review-mark" aria-hidden="true">“</span>
+        <p class="sale-review-summary">I found the whole process efficient. The team was cooperative and supportive throughout, and the purchase met my expectations.</p>
+        <div class="sale-review-person">
+          <span class="sale-review-initials" aria-hidden="true">RK</span>
+          <div>
+            <h3 class="sale-review-name">Richard Kivuvi</h3>
+            <p class="sale-review-property">Kitanga, Machakos · 1.75 acres</p>
+          </div>
+        </div>
       </article>
       <article class="sale-review-card">
-        <p class="sale-review-location">Machakos</p>
-        <h3>Kitanga · 1.5 acres</h3>
-        <p class="sale-review-summary">The buyer appreciated the honest advice and clear consultations. They felt they could trust the team to guide them through each step.</p>
-        <p class="sale-review-name">Kelvin Kilonzo</p>
+        <span class="sale-review-mark" aria-hidden="true">“</span>
+        <p class="sale-review-summary">I appreciated the honest advice and clear consultations. I felt I could trust Danlo to guide me through each step of the purchase.</p>
+        <div class="sale-review-person">
+          <span class="sale-review-initials" aria-hidden="true">KK</span>
+          <div>
+            <h3 class="sale-review-name">Kelvin Kilonzo</h3>
+            <p class="sale-review-property">Kitanga, Machakos · 1.5 acres</p>
+          </div>
+        </div>
       </article>
       <article class="sale-review-card">
-        <p class="sale-review-location">Machakos</p>
-        <h3>Kitanga · 3.75 acres</h3>
-        <p class="sale-review-summary">The buyer said the purchase fulfilled what they had hoped for. They felt settled and at peace after completing the process.</p>
-        <p class="sale-review-name">Maryanne Awino</p>
+        <span class="sale-review-mark" aria-hidden="true">“</span>
+        <p class="sale-review-summary">I found what I was hoping for. The purchase went smoothly, and I feel settled and at peace now that it’s complete.</p>
+        <div class="sale-review-person">
+          <span class="sale-review-initials" aria-hidden="true">MA</span>
+          <div>
+            <h3 class="sale-review-name">Maryanne Awino</h3>
+            <p class="sale-review-property">Kitanga, Machakos · 3.75 acres</p>
+          </div>
+        </div>
       </article>
     </div>
   </div>

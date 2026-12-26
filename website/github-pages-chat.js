@@ -1,4 +1,5 @@
 import { sendDanloEmail } from './email.js';
+import { installAskDanlo } from './ask.js';
 
 const contact = document.createElement('div');
 contact.className = 'danlo-chat';
@@ -16,7 +17,7 @@ contact.innerHTML = `
     </div>
     <form class="danlo-chat-form" method="dialog">
       <label for="danlo-chat-name">Name</label>
-      <input id="danlo-chat-name" name="name" autocomplete="name" maxlength="100" required autofocus>
+      <input id="danlo-chat-name" name="name" autocomplete="name" maxlength="100" required>
       <fieldset>
         <legend>How can we reach you?</legend>
         <p id="danlo-chat-hint">Enter an email address or phone number.</p>
@@ -114,4 +115,5 @@ form.addEventListener('submit', async event => {
   }
 });
 
+installAskDanlo(contact);
 document.body.append(contact);

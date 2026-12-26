@@ -26,7 +26,6 @@ INVESTMENT_FIELDS = '''<fieldset class="investment-fields" id="investment-fields
   <div class="inquiry-field"><label for="investor-timeline">Acquisition timeline</label><input id="investor-timeline" name="timeline" maxlength="70"></div>
 </div>
 </fieldset>'''
-INQUIRY_JS = (root / 'website' / 'github-pages-inquiry.js').read_text()
 
 CONTACT_SECTION = CONTACT_SECTION.replace(
     '<option value="contact">General inquiry</option>',
@@ -37,7 +36,8 @@ CONTACT_SECTION = CONTACT_SECTION.replace(
 )
 index=target/'index.html'
 s=index.read_text();a=s.index('<section class="contact-section"');b=s.index('</section>',a)+len('</section>');s=s[:a]+CONTACT_SECTION+s[b:];index.write_text(s)
-(target/'assets'/'inquiry.js').write_text(INQUIRY_JS)
+for filename in ('inquiry.js', 'email.js', 'chat.js', 'chat.css'):
+    shutil.copyfile(root / 'website' / f'github-pages-{filename}', target / 'assets' / filename)
 (target/'assets'/'enquiries-admin.js').unlink(missing_ok=True)
 for p in target.rglob('*'):
  if p.is_file() and p.suffix in ['.html','.js','.xml','.txt','.css']:

@@ -73,6 +73,71 @@
   font: 400 clamp(1.625rem, 3vw, 2.625rem)/1.25 Georgia, serif;
 }
 
+.company-philosophy h3 {
+  margin: 0 0 .875rem;
+  font: 600 .875rem/1.4 Inter, Arial, sans-serif;
+  color: #f2cf92;
+}
+
+.company-philosophy p {
+  margin: 0;
+  color: #f0ede7;
+  font: 400 1rem/1.65 Inter, Arial, sans-serif;
+}
+
+.company-philosophy .company-philosophy-motto {
+  margin-bottom: .875rem;
+  color: #fff;
+  font: inherit;
+}
+
+.company-purpose {
+  padding-block: clamp(2.75rem, 6.5vw, 5.75rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.company-purpose-grid,
+.company-values-grid {
+  display: grid;
+  gap: clamp(1rem, 3vw, 2rem);
+}
+
+.company-purpose-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.company-purpose-grid > section {
+  padding-top: 1.25rem;
+  border-top: 2px solid var(--gold);
+}
+
+.company-values {
+  margin-top: clamp(2rem, 5vw, 4rem);
+}
+
+.company-values-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+}
+
+.company-values-grid li {
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--line);
+  background: var(--cream);
+}
+
+.company-values-grid h3 {
+  margin: 0 0 .5rem;
+  font: 400 clamp(1.25rem, 2vw, 1.5rem)/1.2 Georgia, serif;
+}
+
+.company-purpose-grid p,
+.company-values-grid p {
+  margin-bottom: 0;
+}
+
 .company-team {
   padding-block: clamp(2.75rem, 6.5vw, 5.75rem);
   scroll-margin-top: 7.5rem;
@@ -185,8 +250,13 @@
 @media (max-width: 700px) {
   .company-hero-grid,
   .company-story-grid,
+  .company-purpose-grid,
   .company-founder-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .company-values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .company-founder-copy {
@@ -200,6 +270,7 @@
 }
 
 @media (max-width: 500px) {
+  .company-values-grid,
   .company-team-grid {
     grid-template-columns: minmax(0, 1fr);
   }

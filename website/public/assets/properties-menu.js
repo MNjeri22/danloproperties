@@ -4,6 +4,23 @@
   const trigger = root.querySelector('.properties-toggle');
   const panel = root.querySelector('.properties-mega');
 
+  const footerLocations = document.querySelector('footer a[href*="?location="]')?.closest('.footer-links');
+  if (footerLocations) {
+    const locations = document.createElement('section');
+    locations.className = 'mega-locations';
+    locations.setAttribute('aria-labelledby', 'properties-location-title');
+
+    const title = document.createElement('h2');
+    title.id = 'properties-location-title';
+    title.textContent = 'Browse by location';
+
+    const links = footerLocations.cloneNode(true);
+    links.className = 'mega-location-links';
+    locations.append(title, links);
+    panel.insertBefore(locations, panel.querySelector('.mega-footer'));
+    panel.classList.add('has-location-links');
+  }
+
   function setOpen(open) {
     panel.hidden = !open;
     trigger.setAttribute('aria-expanded', String(open));

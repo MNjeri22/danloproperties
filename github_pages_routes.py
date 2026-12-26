@@ -63,7 +63,11 @@ def rewrite_links(page, directory=None):
 
     page = re.sub(r'(class="skip-link" )?\bhref="([^"]*)"', replace_link, page)
     page = re.sub(r'src="assets/(land-data|comparison|navigation)\.js(?:\?v=\d+)?"', r'src="assets/\1.js?v=3"', page)
-    return re.sub(r'src="assets/inquiry\.js(?:\?v=\d+)?"', 'src="assets/inquiry.js?v=4"', page)
+    page = re.sub(r'src="assets/inquiry\.js(?:\?v=\d+)?"', 'src="assets/inquiry.js?v=5"', page)
+    if 'src="assets/navigation.js?v=3"' in page:
+        page = page.replace('</head>', '<link rel="stylesheet" href="assets/chat.css">\n</head>', 1)
+        page = page.replace('</body>', '<script type="module" src="assets/chat.js"></script>\n</body>', 1)
+    return page
 
 
 def page_url(page, url):

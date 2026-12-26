@@ -32,7 +32,6 @@
   };
   if (!form) return;
 
-  const accessKey = '57ad9806-daaf-41dd-a337-64c4f6f877ce';
   const typeSelect = document.getElementById('inquiry-type');
   const propertySelect = document.getElementById('inquiry-property');
   const dateInput = document.getElementById('visit-date');
@@ -110,8 +109,6 @@
     const title = property ? landSize(property) + ' — ' + property.title : '';
     values.type = types[values.type];
     values.subject = 'Danlo Properties — ' + values.type + (title ? ' | ' + title : '');
-    values.from_name = 'Danlo Properties Website';
-    values.access_key = accessKey;
     if (property) {
       values.property = title + ' (' + property.area + ')';
       values.listing = new URL(property.url, document.baseURI).href;
@@ -126,17 +123,9 @@
     submitButton.firstChild.textContent = 'Sending…';
     form.setAttribute('aria-busy', 'true');
     feedback.textContent = 'Sending your enquiry…';
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 15000);
     try {
-      const response = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(values),
-        signal: controller.signal
-      });
-      const result = await response.json();
-      if (!response.ok || result.success !== true) {
+      const { sendDanloEmail } = await import('./email.js');
+      if (!await sendDanloEmail(values)) {
         feedback.textContent = 'Your enquiry could not be sent. Your details are still here. Please try again or call Danlo.';
         return;
       }
@@ -146,7 +135,6 @@
     } catch {
       feedback.textContent = 'We couldn’t confirm that your enquiry was sent. Your details are still here. Please try again or call Danlo.';
     } finally {
-      clearTimeout(timeout);
       sending = false;
       submitButton.disabled = false;
       form.removeAttribute('aria-busy');

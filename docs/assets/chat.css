@@ -1,0 +1,158 @@
+.danlo-chat {
+  --chat-green: #1d352d;
+  --chat-inset: 1rem;
+}
+
+.danlo-chat-launcher,
+.danlo-chat-form button {
+  min-height: 44px;
+  padding: .625rem .875rem;
+  border: 1px solid transparent;
+  font: 600 .875rem/1.25 Inter, Arial, sans-serif;
+  cursor: pointer;
+}
+
+.danlo-chat-launcher {
+  position: fixed;
+  z-index: 60;
+  right: max(var(--chat-inset), env(safe-area-inset-right));
+  bottom: max(var(--chat-inset), env(safe-area-inset-bottom));
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  padding: .75rem 1rem;
+  border-radius: 2rem;
+  color: #fff;
+  background: var(--chat-green);
+  box-shadow: 0 .35rem 1.25rem #20202036;
+}
+
+.danlo-chat-dialog {
+  position: fixed;
+  inset: auto max(var(--chat-inset), env(safe-area-inset-right)) max(var(--chat-inset), env(safe-area-inset-bottom)) auto;
+  width: min(23rem, calc(100% - 2 * var(--chat-inset)));
+  max-height: calc(100dvh - 2 * var(--chat-inset));
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid var(--line, #ded8d1);
+  border-radius: .75rem;
+  color: var(--ink, #202020);
+  background: #fff;
+  box-shadow: 0 .75rem 2.5rem #20202042;
+}
+
+.danlo-chat-dialog::backdrop {
+  background: #17241c38;
+}
+
+.danlo-chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .625rem 1rem .625rem 1.125rem;
+  color: #fff;
+  background: var(--chat-green);
+}
+
+.danlo-chat-header h2 {
+  margin: 0;
+  color: inherit;
+  font: 400 1.5rem/1.2 Georgia, serif;
+}
+
+.danlo-chat-close {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+
+.danlo-chat-form {
+  padding: 1rem 1.125rem;
+}
+
+.danlo-chat-form fieldset {
+  min-width: 0;
+  margin: .875rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.danlo-chat-form label,
+.danlo-chat-form legend {
+  display: block;
+  padding: 0;
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+.danlo-chat-form label:not(:first-child) {
+  margin-top: .625rem;
+}
+
+.danlo-chat-form #danlo-chat-hint,
+.danlo-chat-form .danlo-chat-feedback {
+  margin: .25rem 0 0;
+  font-size: .875rem;
+  line-height: 1.5;
+  color: var(--gray, #62625e);
+}
+
+.danlo-chat-form .danlo-chat-feedback:not(:empty) {
+  margin-top: .75rem;
+}
+
+.danlo-chat-form input:not([hidden]),
+.danlo-chat-form textarea {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin-top: .25rem;
+  padding: .5rem .625rem;
+  border: 1px solid #a9a59c;
+  border-radius: .25rem;
+  color: inherit;
+  background: #fff;
+  font: 400 1rem/1.4 Inter, Arial, sans-serif;
+}
+
+.danlo-chat-form textarea {
+  resize: vertical;
+}
+
+.danlo-chat-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .875rem;
+}
+
+.danlo-chat-form button {
+  flex: 1 0 auto;
+  border-radius: .25rem;
+  background: var(--red, #b82025);
+  color: #fff;
+}
+
+.danlo-chat-form button[value="whatsapp"] {
+  border-color: var(--chat-green);
+  color: var(--chat-green);
+  background: #fff;
+}
+
+.danlo-chat-form button:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+.danlo-chat :focus-visible {
+  outline: 2px solid #af771f;
+  outline-offset: 2px;
+}

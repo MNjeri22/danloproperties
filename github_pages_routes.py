@@ -62,7 +62,8 @@ def rewrite_links(page, directory=None):
         return f'{skip_link or ""}href="{page_href(href, directory)}"'
 
     page = re.sub(r'(class="skip-link" )?\bhref="([^"]*)"', replace_link, page)
-    return re.sub(r'src="assets/(inquiry|land-data|comparison|navigation)\.js(?:\?v=\d+)?"', r'src="assets/\1.js?v=3"', page)
+    page = re.sub(r'src="assets/(land-data|comparison|navigation)\.js(?:\?v=\d+)?"', r'src="assets/\1.js?v=3"', page)
+    return re.sub(r'src="assets/inquiry\.js(?:\?v=\d+)?"', 'src="assets/inquiry.js?v=4"', page)
 
 
 def page_url(page, url):

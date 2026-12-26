@@ -36,7 +36,7 @@ CONTACT_SECTION = CONTACT_SECTION.replace(
 )
 index=target/'index.html'
 s=index.read_text();a=s.index('<section class="contact-section"');b=s.index('</section>',a)+len('</section>');s=s[:a]+CONTACT_SECTION+s[b:];index.write_text(s)
-for filename in ('inquiry.js', 'email.js', 'chat.js', 'chat.css'):
+for filename in ('inquiry.js', 'email.js', 'chat.js', 'chat.css', 'ask.js', 'answers.js'):
     shutil.copyfile(root / 'website' / f'github-pages-{filename}', target / 'assets' / filename)
 (target/'assets'/'enquiries-admin.js').unlink(missing_ok=True)
 for p in target.rglob('*'):

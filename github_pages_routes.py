@@ -65,8 +65,8 @@ def rewrite_links(page, directory=None):
     page = re.sub(r'src="assets/(land-data|comparison|navigation)\.js(?:\?v=\d+)?"', r'src="assets/\1.js?v=3"', page)
     page = re.sub(r'src="assets/inquiry\.js(?:\?v=\d+)?"', 'src="assets/inquiry.js?v=5"', page)
     if 'src="assets/navigation.js?v=3"' in page:
-        page = page.replace('</head>', '<link rel="stylesheet" href="assets/chat.css">\n</head>', 1)
-        page = page.replace('</body>', '<script type="module" src="assets/chat.js"></script>\n</body>', 1)
+        page = page.replace('</head>', '<link rel="stylesheet" href="assets/chat.css?v=2">\n</head>', 1)
+        page = page.replace('</body>', '<script type="module" src="assets/chat.js?v=2"></script>\n</body>', 1)
     return page
 
 

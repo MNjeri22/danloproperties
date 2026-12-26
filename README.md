@@ -15,7 +15,7 @@ Official website source for Danlo Properties Ltd — land opportunities in Kenya
 
 ## Enquiries
 
-The GitHub-only website prepares an email for visitors to review and send through their own email app to danlopropertiesltd@gmail.com. It does not save enquiry records or run a private inbox. Automatic Gmail notification code is retained for possible future server integration, but is not active on GitHub Pages.
+The GitHub Pages enquiry form submits to Web3Forms, which emails submissions to danlopropertiesltd@gmail.com. The form source for this deployment is `website/github-pages-inquiry.js`, copied to `docs/assets/inquiry.js` by the build script.
 
 ## Rebuilding
 
